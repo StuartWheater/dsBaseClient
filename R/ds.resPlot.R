@@ -13,6 +13,9 @@
 #' @param traindataname The name of the dataset used to train the model.
 #' @param which A numeric value deciding what type of plot to return. 
 #' 1 = residuals vs fitted plot, 2 = QQ plot, 0 = both (default).
+#' @param pch todo find purpose
+#' @param col todo find purpose
+#' @param lty todo find purpose
 #' @param datasources A list of \code{\link[DSI]{DSConnection-class}} objects obtained after login. 
 #' If the \code{datasources} argument is not specified the default set of connections will be used: 
 #' see \code{\link[DSI]{datashield.connections_default}}.

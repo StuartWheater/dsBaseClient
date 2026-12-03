@@ -2,8 +2,7 @@
 #' @title ds.predict
 #' @description Generates server-side predictions using the client-side output from \code{ds.glm}.
 #' 
-#' @details 
-#' This function takes the client-side output from \code{ds.glm} and sends the necessary components
+#' @details This function takes the client-side output from \code{ds.glm} and sends the necessary components
 #' (coefficients, family, formula, and any categorical variables) to the server for prediction.
 #' 
 #' Server function called: \code{predictDS2}
@@ -52,7 +51,8 @@
 #'   
 #'   # Example: Fit the model using ds.glm for study1 and study2
 #'   fitted_model <- ds.glm(formula = "LAB_TSC ~ LAB_HDL + PM_BMI_CONTINUOUS * GENDER + MEDI_LPD",
-#'                         data = "D", family = "gaussian", datasources = connections[c("study1", "study2"]))
+#'                         data = "D", family = "gaussian", datasources = connections[
+#'                         c("study1", "study2"]))
 #'                          
 #'   # Predictions for study3
 #'   ds.predict(name = fitted_model, newdataname = "D", type = "response",

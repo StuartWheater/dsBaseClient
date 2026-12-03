@@ -6,8 +6,7 @@
 #' 2. Combine numeric year, month, and day into a full date (\code{makedate})  
 #' 3. Compute the time interval between two dates (\code{timebetween})
 #' 
-#' @details
-#' If the input is a data-frame column, it must be provided in the \code{x} argument as
+#' @details If the input is a data-frame column, it must be provided in the \code{x} argument as
 #' data-frame$column. 
 #' Inputs for \code{extractdate} and \code{timebetween} must be date objects.  
 #' For \code{makedate}, three numeric vectors (year, month, day) must be provided in the correct

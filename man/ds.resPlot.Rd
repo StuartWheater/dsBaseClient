@@ -22,6 +22,12 @@ ds.resPlot(
 \item{which}{A numeric value deciding what type of plot to return. 
 1 = residuals vs fitted plot, 2 = QQ plot, 0 = both (default).}
 
+\item{pch}{todo find purpose}
+
+\item{col}{todo find purpose}
+
+\item{lty}{todo find purpose}
+
 \item{datasources}{A list of \code{\link[DSI]{DSConnection-class}} objects obtained after login. 
 If the \code{datasources} argument is not specified the default set of connections will be used: 
 see \code{\link[DSI]{datashield.connections_default}}.}
